@@ -3,7 +3,7 @@
     // ===== EDIT THESE =====
     isPrivate: false,      // true = only private, false = only public, null = don't check
     has90Projects: true,   // true = at least minProjects, false = below it, null = don't check
-    minProjects: 90,       // the project cutoff
+    minProjects: 1,       // the project cutoff
     dryRun: true,          // true = only list matches, false = actually click Follow
 
     // ===== Timing and safety (from the original script) =====
