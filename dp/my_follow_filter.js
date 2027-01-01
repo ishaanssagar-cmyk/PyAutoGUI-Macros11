@@ -8,7 +8,7 @@
 
     // ===== Timing and safety (from the original script) =====
     followDelayMs: 40,     // gap between follows
-    verifyWaitMs: 80,      // wait before checking a follow registered
+    verifyWaitMs: 1,      // wait before checking a follow registered
     maxFollows: 100000,    // safety cap for the run
     maxFailuresInARow: 3,  // stop if follows keep failing (likely rate-limited)
   };
